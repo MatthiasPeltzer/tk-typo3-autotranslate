@@ -1,5 +1,16 @@
 # Changelog
 
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [3.1.1] - 2026-11-28
+
+### Changed
+
+- Require `deepl/deepl-php` instead of the abandoned `deeplcom/deepl-php` package (same library, new Packagist name).
+
 ## [3.1.0] - 2026-11-28
 
 ### Changed
@@ -422,3 +433,54 @@
 ### Fixes
 - Fixed field names in site configuration
 - PHP 8 bugfixes & stabilizations
+
+[3.1.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.1.0...v3.1.1
+[3.1.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.12...v3.1.0
+[3.0.12]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.11...v3.0.12
+[3.0.11]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.10...v3.0.11
+[3.0.10]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.9...v3.0.10
+[3.0.9]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.8...v3.0.9
+[3.0.8]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.7...v3.0.8
+[3.0.7]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.6...v3.0.7
+[3.0.6]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.5...v3.0.6
+[3.0.5]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.4...v3.0.5
+[3.0.4]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.3...v3.0.4
+[3.0.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.2...v3.0.3
+[3.0.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.1...v3.0.2
+[3.0.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.0...v3.0.1
+[3.0.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.5.1...v3.0.0
+[2.5.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.5.0...v2.5.1
+[2.5.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.4.1...v2.5.0
+[2.4.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.4.0...v2.4.1
+[2.4.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.3.3...v2.4.0
+[2.3.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.3.2...v2.3.3
+[2.3.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.3.1...v2.3.2
+[2.3.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.3.0...v2.3.1
+[2.3.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.2.5...v2.3.0
+[2.2.5]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.2.4...v2.2.5
+[2.2.4]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.2.3...v2.2.4
+[2.2.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.2.2...v2.2.3
+[2.2.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.2.1...v2.2.2
+[2.2.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.2.0...v2.2.1
+[2.2.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.1.3...v2.2.0
+[2.1.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.1.2...v2.1.3
+[2.1.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.1.1...v2.1.2
+[2.1.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.1.0...v2.1.1
+[2.1.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v2.0.0...v2.1.0
+[2.0.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.3.2...v2.0.0
+[1.3.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.3.1...v1.3.2
+[1.3.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.2.3...v1.3.0
+[1.2.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.2.2...v1.2.3
+[1.2.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.2.1...v1.2.2
+[1.2.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.1.1...v1.2.0
+[1.1.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.0.4...v1.1.0
+[1.0.4]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.0.3...v1.0.4
+[1.0.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.0.2...v1.0.3
+[1.0.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v0.9.3...v1.0.0
+[0.9.3]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v0.9.2...v0.9.3
+[0.9.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/releases/tag/v0.9.2
