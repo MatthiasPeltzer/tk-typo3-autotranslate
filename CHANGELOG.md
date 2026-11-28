@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.1.0] - 2026-11-28
+
+### Changed
+
+- **PHP 8.3–8.6 only:** `composer.json` and `ext_emconf.php` require `>=8.3 <8.7` (was `>=8.2 <8.6`); PHP 8.2 is no longer supported. CI quality matrix and functional jobs use 8.3–8.6; PHPStan baseline targets 8.3+; installation docs and README updated.
+
 ## [3.0.12] - 2026-09-12
 
 ### Fixed
