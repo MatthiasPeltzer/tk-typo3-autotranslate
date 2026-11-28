@@ -41,7 +41,7 @@ Introduction
 What is AutoTranslate?
 ---------------------
 
-AutoTranslate is a TYPO3 extension that provides automatic translations of pages and content elements via the DeepL API. The extension supports TYPO3 v13.4 LTS and v14, with PHP 8.2 - 8.5.
+AutoTranslate is a TYPO3 extension that provides automatic translations of pages and content elements via the DeepL API. The extension supports TYPO3 v13.4 LTS and v14, with PHP 8.3 - 8.6.
 
 Features
 --------

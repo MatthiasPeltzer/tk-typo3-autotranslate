@@ -56,7 +56,7 @@ Version 3.0.0 introduces breaking changes. Please read carefully before upgradin
 ### Requirements Changed
 
 - **TYPO3**: Now requires 13.4 or 14.x (dropped support for 11 and 12)
-- **PHP**: Now requires 8.2 - 8.5
+- **PHP**: Now requires 8.3 - 8.6 (`>=8.3 <8.7`)
 
 ### Breaking Changes
 

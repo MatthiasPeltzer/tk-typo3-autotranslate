@@ -29,7 +29,7 @@ This extension automates the translation of content elements in the TYPO3 backen
 
 | Autotranslate | TYPO3      | PHP       | DeepL PHP |
 |---------------|------------|-----------|-----------|
-| 3.x           | 13.4 - 14  | 8.2 - 8.5 | ^1.5      |
+| 3.x           | 13.4 - 14  | 8.3 - 8.6 | ^1.5      |
 | 2.x           | 11 - 13    | 7.4 - 8.4 | 1.4 - 1.x |
 | 1.x           | 10 - 13    | 7.4 - 8.3 | 1.4       |
 
@@ -90,8 +90,8 @@ vendor/bin/typo3 autotranslate:batch:run 10
 Version 3.0.0 drops support for TYPO3 11 and 12. Key changes:
 
 - **TYPO3 13.4 LTS / 14** required
-- **PHP 8.2 - 8.5** required
-- Modernized codebase using PHP 8.2+ features (`final`, `readonly`, `match`, arrow functions)
+- **PHP 8.3 - 8.6** required (`>=8.3 <8.7`)
+- Modernized codebase using PHP 8.3+ features (`final`, `readonly`, `match`, arrow functions)
 - Removed all TYPO3 11/12 compatibility code
 - Site Configuration items use modern `label`/`value` format
 - Uses `PropagateResponseException` instead of `header()` + `exit` for redirects
