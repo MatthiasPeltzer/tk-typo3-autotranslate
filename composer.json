@@ -19,7 +19,7 @@
         "ext-json": "*",
         "ext-simplexml": "*",
         "typo3/cms-core": "^13.4 || ^14.0",
-        "deeplcom/deepl-php": "^1.5"
+        "deepl/deepl-php": "^1.5"
     },
     "require-dev": {
         "codeception/codeception": "^5.2",
