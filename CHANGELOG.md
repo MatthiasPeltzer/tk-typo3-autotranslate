@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.2] - 2026-12-05
+
+### Fixed
+
+- Translation errors in CLI runs (scheduler, console commands, import scripts) no longer crash DataHandler with "Call to a member function set() on null"; the error is logged and reported as a non-session flash message.
+- Translated values are clipped to the column's TCA `max`, so longer translations (e.g. `pages.subtitle`) no longer fail with "Data too long for column".
+
 ## [3.1.1] - 2026-11-28
 
 ### Changed
@@ -434,6 +441,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed field names in site configuration
 - PHP 8 bugfixes & stabilizations
 
+[3.1.2]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.1.1...v3.1.2
 [3.1.1]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.12...v3.1.0
 [3.0.12]: https://github.com/MatthiasPeltzer/tk-typo3-autotranslate/compare/v3.0.11...v3.0.12
