@@ -128,7 +128,7 @@ final class Records
             if ($value === null && !$writeNullValues) {
                 continue;
             }
-            $update->set($property, $value);
+            $update->set($property, self::clipToMaxLength($table, (string)$property, $value));
             $hasSet = true;
         }
 
@@ -137,6 +137,21 @@ final class Records
         }
 
         $update->executeStatement();
+    }
+
+    /**
+     * Translations are often longer than their source; clip strings to the
+     * column's TCA "max" so length-limited columns (e.g. pages.subtitle) do not
+     * make the UPDATE fail.
+     */
+    private static function clipToMaxLength(string $table, string $column, mixed $value): mixed
+    {
+        $max = (int)($GLOBALS['TCA'][$table]['columns'][$column]['config']['max'] ?? 0);
+        if (!is_string($value) || $max <= 0 || mb_strlen($value) <= $max) {
+            return $value;
+        }
+
+        return rtrim(mb_substr($value, 0, $max - 1)) . '…';
     }
 
     /**

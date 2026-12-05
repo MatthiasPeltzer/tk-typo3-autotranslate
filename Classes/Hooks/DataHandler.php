@@ -8,7 +8,9 @@ use ThieleUndKlose\Autotranslate\Utility\Records;
 use ThieleUndKlose\Autotranslate\Utility\TranslationHelper;
 use ThieleUndKlose\Autotranslate\Utility\Translator;
 use TYPO3\CMS\Backend\Utility\BackendUtility;
+use TYPO3\CMS\Core\Core\Environment;
 use TYPO3\CMS\Core\DataHandling\DataHandler as CoreDataHandler;
+use TYPO3\CMS\Core\Log\LogManager;
 use TYPO3\CMS\Core\Messaging\FlashMessage;
 use TYPO3\CMS\Core\Messaging\FlashMessageService;
 use TYPO3\CMS\Core\SingletonInterface;
@@ -163,16 +165,7 @@ final class DataHandler implements SingletonInterface
                 );
             }
         } catch (\Exception $e) {
-            $flashMessage = GeneralUtility::makeInstance(
-                FlashMessage::class,
-                'Error during translation: ' . $e->getMessage(),
-                'Translation Error',
-                ContextualFeedbackSeverity::WARNING,
-                true
-            );
-            GeneralUtility::makeInstance(FlashMessageService::class)
-                ->getMessageQueueByIdentifier()
-                ->addMessage($flashMessage);
+            $this->reportTranslationError($e);
         }
     }
 
@@ -231,17 +224,30 @@ final class DataHandler implements SingletonInterface
                 $fields
             );
         } catch (\Exception $e) {
-            $flashMessage = GeneralUtility::makeInstance(
-                FlashMessage::class,
-                'Error during translation: ' . $e->getMessage(),
-                'Translation Error',
-                ContextualFeedbackSeverity::WARNING,
-                true
-            );
-            GeneralUtility::makeInstance(FlashMessageService::class)
-                ->getMessageQueueByIdentifier()
-                ->addMessage($flashMessage);
+            $this->reportTranslationError($e);
         }
+    }
+
+    /**
+     * Session flash messages need a backend user session, which CLI runs
+     * (scheduler, console commands, import scripts) do not have.
+     */
+    private function reportTranslationError(\Exception $e): void
+    {
+        GeneralUtility::makeInstance(LogManager::class)
+            ->getLogger(self::class)
+            ->warning('Error during translation: ' . $e->getMessage(), ['exception' => $e]);
+
+        $flashMessage = GeneralUtility::makeInstance(
+            FlashMessage::class,
+            'Error during translation: ' . $e->getMessage(),
+            'Translation Error',
+            ContextualFeedbackSeverity::WARNING,
+            !Environment::isCli()
+        );
+        GeneralUtility::makeInstance(FlashMessageService::class)
+            ->getMessageQueueByIdentifier()
+            ->addMessage($flashMessage);
     }
 
     /**
